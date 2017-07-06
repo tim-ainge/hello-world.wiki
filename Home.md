@@ -12,9 +12,9 @@ Specifically we are looking to see if GitHub can be configured and extended to m
 
 Concentric circles of audience.
 
-1. Team
-    1. Organisation
-        1. WoG
+- Team
+    - Organisation
+        - WoG
 
 We are focusing on our team for the purposes of this alpha assessment.
 
