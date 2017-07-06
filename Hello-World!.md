@@ -1,5 +1,3 @@
-# Hello World!
-
 Welcome to the hello-world project! 
 
 ## Objective 
